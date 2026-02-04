@@ -1,0 +1,43 @@
+ *{ 
+            margin: 0;
+        }
+        .na{
+           background: #46e6dc; 
+            border: 10px solid green;
+           border-radius: 10px;
+           margin: 20px;
+           padding: 10px;
+           
+        }
+        h3{
+            text-decoration:overline
+        }
+        .h{
+            font-size: larger;
+            color: blue;
+            box-shadow:10px 10px 10px chartreuse;
+            
+        }
+        .mim{
+            border: 2px solid green;
+            background: rgb(6, 197, 226);
+            border: 20px solid;
+            display:inline-block;
+        }
+        .header{
+            border: 20px solid green;
+            border-radius: 30px;
+            text-align: center;
+            padding: 10px;
+            margin: 10px;
+            height: 200px;
+            background-image: url('nayeem.jpg');
+             /* background-image: url(../download.png); */
+            background-size:contain;
+            background-position: center;
+
+        }
+        
+        
+            
+        
